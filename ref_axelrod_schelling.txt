@@ -1,0 +1,329 @@
+                                                               Residential segregation and cultural dissemination: An Axelrod-Schelling model.
+                                                                           C. Gracia-Lázaro,1 L. Fernández-Lafuerza,2 L. M. Florı́a,3, 1, ∗ and Y. Moreno3, 4, †
+                                                                     1
+                                                                       Departamento de Fı́sica de la Materia Condensada, University of Zaragoza, Zaragoza E-50009, Spain
+                                                              2
+                                                                IFISC, Instituto de Fı́sica Interdisciplinar y Sistemas Complejos (CSIC-UIB), E-07122 Palma de Mallorca, Spain
+                                                            3
+                                                              Institute for Biocomputation and Physics of Complex Systems (BIFI), University of Zaragoza, Zaragoza 50009, Spain
+                                                                              4
+                                                                                Departamento de Fı́sica Teórica. University of Zaragoza, Zaragoza E-50009, Spain
+                                                                                                              (Dated: October 30, 2018)
+                                                                     In the Axelrod’s model of cultural dissemination, we consider mobility of cultural agents through the intro-
+                                                                  duction of a density of empty sites and the possibility that agents in a dissimilar neighborhood can move to them
+                                                                  if their mean cultural similarity with the neighborhood is below some threshold. While for low values of the
+arXiv:0907.2360v1 [physics.soc-ph] 14 Jul 2009
+
+
+
+
+                                                                  density of empty sites the mobility enhances the convergence to a global culture, for high enough values of it the
+                                                                  dynamics can lead to the coexistence of disconnected domains of different cultures. In this regime, the increase
+                                                                  of initial cultural diversity paradoxically increases the convergence to a dominant culture. Further increase of
+                                                                  diversity leads to fragmentation of the dominant culture into domains, forever changing in shape and number,
+                                                                  as an effect of the never ending eroding activity of cultural minorities.
+
+                                                                  PACS numbers: 87.23.Ge, 89.20.-a, 89.75.Fb
+
+
+                                                    The use of agent-based models (ABM) [1] in the study of                  presence of different types of noise (”cultural drift”) [11, 12],
+                                                 social phenomena provides useful insights about the funda-                  as well as the consideration of external fields (influential me-
+                                                 mental causal mechanisms at work in social systems. The                     dia) [13] and global or local non-uniform couplings [14]. Up
+                                                 large-scale (macroscopic) effects of simple forms of (micro-                to now, no investigation of the effects of agent mobility on
+                                                 scopic) social interaction are very often surprising and gener-             cultural transmission has been carried out, with the exception
+                                                 ally hard to anticipate, as vividly demonstrated by one of the              of [15], where individuals move following the gradient of a
+                                                 earliest examples of ABM, the Schelling [2, 3] model of ur-                 ”sugar” landscape (that they consume) and interact culturally
+                                                 ban segregation, that shows how residential segregation can                 with agents in their neighborhood, i.e., mobility is not cultur-
+                                                 emerge from individual choices, even if people have fairly                  ally driven.
+                                                 tolerant preferences regarding the share of like persons in a                  In this paper we incorporate into the Axelrod cultural dy-
+                                                 residential neighborhood.                                                   namics the possibility that agents living in a culturally dissim-
+                                                    To gain insights on the question of why cultural differences             ilar environment can move to other available places, much in
+                                                 between individuals and groups persist despite tendencies to                the spirit of the Schelling model of segregation. This requires
+                                                 become more alike as a consequence of social interactions,                  the introduction of a density of empty sites h in the discrete
+                                                 Axelrod [4] proposed an ABM for the dissemination of cul-                   space (lattice) where agents live. As anticipated by [15] the
+                                                 ture, that has subsequently played a prominent role in the in-              expectations are that the agents mobility should enhance the
+                                                 vestigation of cultural dynamics. Questions concerning the                  convergence to cultural globalization, in the extent that it acts
+                                                 establishment, spread and sustainability of cultures, as well               as a sort of global coupling between agents. It turns out that
+                                                 as on the ”pros and cons” of cultural globalization versus the              these expectations are clearly confirmed when the density h of
+                                                 preservation and coexistence of cultural diversity, are of cen-             empty sites is low enough so that the set of occupied sites per-
+                                                 tral importance both from a fundamental and practical point                 colates the lattice: The transition value depends linearly with
+                                                 of view in today’s world.                                                   the number of agents, so that in an infinite system (thermody-
+                                                                                                                             namical limit) only global cultural states are possible. How-
+                                                    The Axelrod model implements the idea that social influ-
+                                                                                                                             ever, for large enough values of h, new phenomena appear
+                                                 ence is ”homophilic”, i.e. the likelihood that a cultural fea-
+                                                                                                                             associated to the mixed Axelrod-Schelling social dynamics,
+                                                 ture will spread from an individual to another depends on
+                                                                                                                             including a new multicultural fragmented phase at very low
+                                                 how many other features they may have already in common
+                                                                                                                             values of the initial cultural diversity, a (seemingly first or-
+                                                 [4]. The resulting dynamics converges to a global monocul-
+                                                                                                                             der) transition to cultural globalization triggered by mobility,
+                                                 tural macroscopic state when initial cultural diversity is below
+                                                                                                                             and the fragmentation of the dominant culture into separated
+                                                 a critical value, while above it homophilic social influence is
+                                                                                                                             domains that change continuously as the result of erosive pro-
+                                                 unable to inforce cultural homogeneity, and multicultural pat-
+                                                                                                                             cesses caused by the mobility of cultural minorities.
+                                                 terns persist asymptotically. This change of behavior has been
+                                                 characterized [5, 6, 7, 8] as a non-equilibrium phase tran-                    In the Axelrod model of cultural dissemination, a culture
+                                                 sition. Subsequent studies have analyzed the effects on this                is modelled as a vector of F integer variables {σf } (f =
+                                                 transition of different lattice or network structures [9, 10], the          1, ..., F ), called cultural features, that can assume q values,
+                                                                                                                             σf = 0, 1, ...q − 1, the possible traits allowed per feature.
+                                                                                                                             At each elementary dynamical step, the culture {σf (i)} of an
+                                                                                                                             individual i randomly chosen is allowed to change (social in-
+                                                 ∗ Electronic address: mario.floria@gmail.com                                fluence) by imitation of an uncommon feature’s trait of a ran-
+                                                 † Electronic address: yamir.moreno@gmail.com                                domly chosen neighbor j, with a probability proportional to
+                                                                                                                                      2
+
+                                                                                         1
+the cultural overlap ωij between both agents, defined as the
+                                                                                                                     L=20 T=0.3
+proportion of shared cultural features,                                                                              L=20 T=0.7
+                                                                                       0.8
+                                                                                                                     L=30 T=0.3
+
+                          1 X
+                               F                                                                                     L=30 T=0.7
+                                                                                                                     L=40 T=0.3
+                  ωij =       δσf (i),σf (j) ,               (1)
+
+
+
+
+                                                                            <Smax/N>
+                                                                                       0.6                           L=40 T=0.7
+                          F
+                              f =1
+                                                                                       0.4
+where δx,y stands for the Kronecker’s delta which is 1 if x = y
+and 0 otherwise. Note that in the Axelrod dynamics the mean
+                                                                                       0.2
+cultural overlap ω̄i of an agent i with its ki neighbors, defined
+as
+                                                                                        0
+                                                                                             0   1   2    3    4       5          6
+
+                              1 X
+                                ki                                                                       q/N
+                      ω̄i =              ωij ,               (2)
+                              ki j=1
+                                                                    FIG. 1: Order parameter hSmax i/N versus scaled initial cultural di-
+not always increases after an interaction takes place with a        versity q/N for a very small density of empty sites h = 0.05 and
+neighboring agent: indeed, it will decrease if the feature          different values of the intolerance T = 0.3, 0.7, and of the lattice
+whose trait has been changed was previously shared with at          linear size L = 20, 30, 40, as indicated in the inset.
+least two other neighbors.
+   To incorporate the mobility of cultural agents into the Axel-
+rod model, two new parameters are introduced, say the density          The usual order parameter for the Axelrod model is
+of empty sites h, and a threshold T (0 ≤ T ≤ 1), that can be        hSmax i/N , where hSmax i is the average number of agents of
+called intolerance. After each elementary step of the Axel-         the dominant (most abundant) culture. Large values (close
+rod dynamics, we perform the following action: If imitation         to unity) of the order parameter are the signature of cultural
+has not occurred and ωij 6= 1, we compute the mean overlap          globalization. In Fig. 1, we plot the order parameter versus
+(2) and if ω̄i < T , then the agent i moves to an empty site        the initial cultural diversity scaled to the population size, q/N ,
+that is randomly chosen. Finally, in the event that the agent i     for a small value of the density of empty sites h = 0.05, and
+randomly chosen is isolated (only empty sites in its neighbor-      different values of the intolerance T and of the linear size L.
+hood), then it moves directly to an empty site.                     We observe the collapse in a single curve of the graphs cor-
+   We define the mobility mi of an agent i as the probability       responding to different lattice sizes and, moreover, that the
+that it moves in one elementary dynamical step (provided it         results are rather insensitive to the intolerance values.
+has been chosen):                                                      For a fixed value of the initial cultural diversity q, the larger
+                                                                    the size N of the population is, the more likely an agent can
+                 mi = (1 − ω̄i ) Θ(T − ω̄i ) ,               (3)
+                                                                    share a cultural feature with someone else in the population.
+where Θ(x) is the Heaviside step function, that takes the value     Hence, as mobility allows contacts with virtually anybody, the
+1 if x > 0, and 0 if x ≤ 0. For an isolated agent, that moves       increase of the population size enhances the tendency towards
+with certainty, one may convene that its mean cultural overlap      cultural globalization, and the monocultural (ordered) phase
+is zero, so that expression (3) applies as well. The average        extends up to higher values of the parameter q. The critical
+mobility m of a configuration is the average of the mobility of     value qc of the transition between consensus and a disordered
+the agents:                                                         multicultural phase diverges with the system size qc ∼ N , so
+                                                                    that in the thermodynamical limit only global cultural states
+                                                                    are possible for a small density h of empty sites.
+                              1 X
+                                     N
+                                                                       We will focuss hereafter on larger values of the density h
+                      m=            mi ,                     (4)
+                              N i=1                                 of empty sites, a regime where the cultural dynamics shows
+                                                                    strikingly different features. At very low values of the initial
+where N is the total number of cultural agents. We will con-        cultural diversity q (so that cultural convergence is strongly fa-
+sider below two-dimensional square lattices of linear size L,       vored), the asymptotic states are characterized by low values
+so that N = (1−h)L2, periodic boundary conditions, and von          of the order parameter hSmax i/N . The reason for the absence
+Neumann neighborhoods, so that the number ki of neighbors           of cultural globalization in this regime is the formation of dis-
+of an agent i is 0 ≤ ki ≤ 4. We fix the number of cultural          connected monocultural domains, a fact that requires values
+features to F = 10, and vary the parameters q, h and T , as         of the density 1 − h of cultural agents (at least) close to (or be-
+well as the linear size L of the lattice.                           low) the site percolation threshold value for the square lattice
+   For the initial conditions for the cultural dynamics, N cul-     (0.593). This new kind of macroscopic multicultural state is
+tural agents are randomly distributed in the L × L sites of         thus of a very different nature from the multicultural phase of
+the square lattice, and randomly assigned a culture. The sim-       the original Axelrod model (h = 0). The values of the order
+ulation is stopped when the number na of active links (i.e.,        parameter in this fragmented phase, represented in Fig. 2a as
+links such that 0 < ωij < 1) vanishes. The results shown be-        a function of q/N with h = 0.5 and T = 0.7 and for sev-
+low are obtained by averaging over a large number (typically        eral values of L, decrease with increasing lattice size, and the
+5 · 102 − 104 ) different initial conditions.                       expectation is that the order parameter vanishes in the thermo-
+                                                                                                                                                      3
+                                                                                               1
+
+
+
+                      1
+                                                                                                                                  q/N=0.1
+                                                                                             0.8
+                                                                                                                                  q/N=1.5
+                                                             L=20                                                                 q/N=2
+                    0.8                                      L=30
+                                                             L=40
+                                                                                             0.6                                  q/N=5
+
+
+
+
+                                                                                         m
+                                                             L=50
+         <Smax/N>
+
+
+
+                    0.6
+                                                                                             0.4
+                                                             (a)
+                    0.4
+                                                                                             0.2
+
+
+                    0.2
+                                                                                              0
+                                                                                                   0                     7                     7
+                                                                                                                   1×10                     2×10
+                      0                                                                                              t
+                          0    1       2        3        4       5           6
+                                               q/N
+
+                                                                                 FIG. 3: (color online) Average mobility m versus time t for h = 0.5,
+                       1                                                         L = 30, T = 0.7 and different values of the scaled initial culture
+                                                                     T=0.2
+                                                                                 diversity q/N as indicated. Unlike the other figures, in this case each
+                     0.8                                             T=0.4       curve represents the results of a single realization. See the text for
+                                                                     T=0.7
+                                                                     T=0.9
+                                                                                 further details.
+          <Smax/N>
+
+
+
+
+                     0.6
+
+                                                             (b)
+                     0.4                                                         observe higher values of hSmax i/N for higher values of the in-
+                                                                                 tolerance T , because agents mobility is an increasing function
+                     0.2                                                         of this parameter (see eq. (3)). The numerical results shown
+                                                                                 in Fig. 2b for different values of T and h = 0.5 nicely confirm
+                      0
+                           0       1       2         3       4               5
+                                                                                 this prediction, in support of the consistency of the previous
+                                               q/N                               argument. Interestingly, for high values of the intolerance T ,
+                                                                                 an almost full degree of cultural globalization is reached, as
+                                                                                 indicated by the values hSmax i/N ≃ 1 of the order parame-
+                                                                                 ter. In those final states almost all agents belong to a single
+FIG. 2: (color online) Order parameter hSmax i/N versus scaled                   connected monocultural cluster. On the contrary, for very low
+initial cultural diversity q/N for an intermediate value of the den-             values of T when mobility is not enhanced, multiculturalism
+sity of empty sites h = 0.5. Panel (a) corresponds to a high                     prevails for the whole range of q values.
+value of the intolerance T = 0.7, and different lattice linear sizes
+L = 20, 30, 40, 50, while in panel (b) L = 40, and different val-                   To characterize the passage from the multicultural frag-
+ues of the intolerance T = 0.2, 0.4, 0.7, 0.9 are used. See the text             mented phase to global consensus with increasing initial cul-
+for further details.                                                             tural diversity, we have computed the histograms of the values
+                                                                                 of Smax /N at values of q where the order parameter increases.
+                                                                                 The histograms display the bimodal characteristics of a first-
+dynamical limit, because the largest cluster size below perco-                   order transition. In a fraction of realizations, the transient
+lation should be independent of the lattice size.                                mobility is able to spread social influence among the clusters
+   The increase of q from the very small values that corre-                      so that global consensus is finally reached. This fraction in-
+spond to the fragmented multicultural phase has the seemingly                    creases with q, to the expense of the fraction of realizations
+paradoxical effect of increasing the order parameter hSmax i/N                   where fragmented multiculturality is reached.
+values, i.e., the increase of the initial cultural disorder pro-                    Further increase of the initial cultural diversity q enhances
+motes cultural globalization. To understand this peculiar be-                    the likelihood of agents sharing no cultural feature with any-
+havior, one must consider the effect of the increase of q in                     body else in the finite population. The presence of these cul-
+the initial mobility of the agents. One expects that the higher                  turally ”alien” agents decreases the value of the order param-
+the value of q is, the lower the initial values of the cultural                  eter and the increase of their number with q is concomitant
+overlap ωij among agents are, and then the higher the initial                    with the transition to multiculturality in the original Axelrod
+mobility of agents should be. Under conditions of high mo-                       model (as well as here, for finite populations). We see in
+bility, the processes of local cultural convergence are slower                   Fig. 2b that the increase of the intolerance parameter T shifts
+than the typical time scales for mobility, so that the agents                    this transition to higher values of q/N , in agreement with the
+can easily move before full local consensus can be achieved,                     enhancement of the convergence to globalization that T pro-
+propagating their common features, and enhancing the social                      duces via mobility, as discussed above. Each alien agent has,
+influence among different clusters. In other words, the attain-                  at all times, a mobility mi = 1, and the average mobility
+ment of different local consensus in disconnected domains is                     cannot decrease in time to zero value when they appear. In
+much less likely to occur, and one should expect the coarsen-                    other words, the asymptotic states of the cultural dynamics
+ing of a dominant culture domain that reaches a higher size. A                   are no longer characterized by m = 0. The time evolution of
+straightforward prediction of this argument is that one should                   the average mobility m for particular realizations at h = 0.5,
+                                                                                                                                        4
+
+                                                                        breaks it up into separate domains, some of them consisting
+                                                                        of single (isolated) individuals. These isolated members of
+                                                                        the dominant culture will eventually adhere to domains, to be
+                                                                        at a later time again exposed to erosion, and so on. Therefore
+                                                                        the shape and number of domains of the dominant culture (as
+                                                                        well as that of the other ones), fluctuate forever. The number
+                                                                        nD0 of isolated dominant culture agents reaches a stationary
+                                                                        value that results from the balance between erosive and adhe-
+                                                                        sive processes. To quantify the strength of the eroding activity
+                                                                        of cultural minorities we show in Fig. 4 the stationary value
+                                                                                                     nD
+                                                                        of the averaged fraction h Smax
+                                                                                                      0
+                                                                                                         i of isolated individuals of the
+                                                                        dominant culture versus the scaled initial cultural diversity,
+                                                                        for h = 0.5, T = 0.7, and L = 30. Soon after the transi-
+                                                                        tion from the fragmented multicultural phase to globalization
+FIG. 4: (color online) As a quantitative measure of this erosion phe-   occurs, erosion increases dramatically, largely contributing to
+nomenon we plot here the stationary value of the averaged frac-         the large values of the stationary mobility m that characterize
+tion nD0 /Smax of isolated individuals of the dominant culture ver-     the multicultural states in the model here introduced.
+sus q/N , for h = 0.5, T = 0.7, and L = 30. The inset shows an             In summary, the introduction of agents mobility through
+illustrative configuration where erosion can take place.
+                                                                        this segregation mechanism into the Axelrod cultural dynam-
+                                                                        ics leads to an enhancement of the convergence to cultural
+                                                                        globalization for small densities of empty sites, while for
+T = 0.7, L = 30 and different values of q/N is shown in Fig
+                                                                        larger densities a new type of multicultural fragmented phase
+3. The value of q/N beyond which the stationary average mo-
+                                                                        appears at low values of the initial cultural diversity q, fol-
+bility is larger than zero signals the appearance of these alien
+                                                                        lowed by a new transition to globalization for increasing val-
+cultural agents.
+                                                                        ues of q that is triggered by the increase in the initial mobil-
+   In addition, the restless character of the alien agents has
+                                                                        ity. Moreover, in the genuine Axelrod transition from global
+an important effect on the geometry of the dominant culture,
+                                                                        consensus to polarization, the shape and number of cultural
+namely its erosion. As an illustrative example, let us consider
+                                                                        domains are here dynamically fluctuating by the competitive
+the situation represented in the inset of Fig. 4, in which an
+                                                                        balance of erosive and adhesive processes associated to the
+agent i of the dominant culture is placed at the frontier of a
+                                                                        agents mobility.
+cluster, having a single neighbor of his kind, and assume that
+an alien agent j has moved recently to one of the empty neigh-
+boring sites of i. When agent i is chosen for an elementary
+dynamical step, there is a probability 1/2 of choosing agent
+                                                                                               Acknowledgments
+j for an imitation trial. As ωij = 0, and then ω̄i = 1/2,
+the agent i will move from there to a randomly chosen empty
+site whenever the intolerance parameter is T > 1/2. We see                 Y. M. is supported by MICINN (Spain) through the
+that, for this particular situation, the erosion of the dominant        Ramón y Cajal Program. This work has been partially sup-
+culture cluster will occur with probability one half.                   ported by MICINN through Grants FIS2006-12781-C02-01,
+   Note that the erosion of the dominant culture cluster does           and FIS2008-01240, and by Comunidad de Aragón (Spain)
+not change the size Smax of the dominant culture. It simply             through a grant to FENOL group.
+
+
+
+
+ [1] R. Axelrod and L. Tesfatsion, in Handbook of Computational              (2002).
+     Economics, Vol. 2: Agent-Based Computational Economics,             [8] F. Vázquez, S. Redner, Europhys. Lett. 78, 18002 (2007).
+     Eds L. Tesfatsion, K. L. Judd (North Holland, Amsterdam,            [9] K. Klemm et al., Phys. Rev. E 67, 026120 (2003).
+     2006).                                                             [10] K. Klemm et al., Physica A 327, 1 (2003).
+ [2] T. C. Schelling, J. Math. Sociol. 1 143, (1971).                   [11] K. Klemm et al., Phys. Rev. E 67, 045101(R) (2003).
+ [3] T. C. Schelling Micromotives and Macrobehavior (Norton,            [12] K. Klemm et al., J. Econ. Dyn. Control 29, 321 (2005).
+     New York, 1978).                                                   [13] J. C. González-Avella, M. G. Cosenza, K. Tucci, Phys. Rev. E
+ [4] R. Axelrod, J. Conflict. Res. 41, 203 (1997).                           72, 065102 (2005).
+ [5] C. Castellano, M. Marsili, A. Vespignani, Phys. Rev. Lett. 85,     [14] J. C González-Avella et al., Phys. Rev. E 73, 046119 (2006).
+     3536 (2000).                                                       [15] R. Axtell, R. Axelrod, J. M. Epstein, M. D. Cohen, Comput.
+ [6] C. Castellano, S. Fortunato, V. Loreto, Rev. Mod. Phys. 81, 591         Math. Organ. Theory 1, 123 (1996).
+     (2009).
+ [7] D. Vilone, A. Vespignani, C. Castellano, Eur. Phys. J. B 30, 399
+

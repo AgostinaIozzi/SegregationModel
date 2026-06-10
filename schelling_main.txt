@@ -1,0 +1,318 @@
+                                                                         Statistical physics of the Schelling model of segregation
+
+                                                                                 Luca Dall’Asta,1 Claudio Castellano,2 and Matteo Marsili1
+                                                             1
+                                                               Abdus Salam International Center for Theoretical Physics, Strada Costiera 11, 34014, Trieste (Italy)
+                                                    2
+                                                        SMC, INFM-CNR and Dipartimento di Fisica, “Sapienza” Università di Roma, P.le A. Moro 2, 00185 Roma, (Italy)
+                                                                  We investigate the static and dynamic properties of a celebrated model of social segregation,
+                                                                providing a complete explanation of the mechanisms leading to segregation both in one- and two-
+                                                                dimensional systems. Standard statistical physics methods shed light on the rich phenomenology of
+                                                                this simple model, exhibiting static phase transitions typical of kinetic constrained models, nontrivial
+                                                                coarsening like in driven-particle systems and percolation-related phenomena.
+arXiv:0707.1681v1 [physics.soc-ph] 11 Jul 2007
+
+
+
+
+                                                    Individuals with similar ideas, habits or preferences             (Moore) neighbors to be different from him. If f ≤ f ∗
+                                                 tend to create cliques and cluster in communities, which             the individual is happy or has utility 1 otherwise he feels
+                                                 results in segregation at the scale of the society. A first          unhappy (utility 0). Unless otherwise stated we consider
+                                                 theoretical analysis of segregation phenomena in social              f ∗ = 1/2, as in the original Schelling model. Two types
+                                                 environments was performed by T.C. Schelling, who de-                of dynamics are possible: constrained dynamics (called
+                                                 fined a model in which agents divided in two species move            “solid model” in Ref. [2]), where only unhappy individ-
+                                                 on a checkerboard according to a given utility function              uals are allowed to move, as long as they are able to find
+                                                 [1]. Within this simple model, Schelling was able to show            a vacancy where they can be happy; and unconstrained
+                                                 that segregation occurs even when individuals have a very            dynamics (called “liquid model” in [2]) where agents are
+                                                 mild preference for neighbors of their own type, as long             allowed to move to vacancies as long as their situation
+                                                 as they are allowed to move in order to satisfy their pref-          does not get worse off. In both cases, following Ref. [2],
+                                                 erence.                                                              we assume an infinite range dynamics, i.e. individuals
+                                                 Interest for Schelling’s results has grown recently among            can move to any suitable vacancy, irrespective of dis-
+                                                 social scientists [2, 3], mathematicians [4] and statisti-           tance. This spin-vacancy exchange dynamics conserves
+                                                 cal physicists [5]. In particular, Ref. [2] suggested re-            only globally the magnetization, but not locally. Natu-
+                                                 lations with models of binary mixtures in physics. In-               ral quantities to characterize the state of the system are
+                                                 deed, the way in which segregation takes place in the                the densities of unhappy sites u(t) and of interfaces n(t),
+                                                 Schelling model resembles the coarsening processes gov-              defined as the fraction of neighboring spins of opposite
+                                                 erning phase separation kinetics [6, 7]. However, apart              type.
+                                                 from a qualitative picture, Ref. [2] does not provide any            We stress that, while it might be appealing to introduce
+                                                 quantitative measure of coarsening from which the scal-              a notion of energy, as e.g. the number of unhappy indi-
+                                                 ing behavior of the segregation process could be inferred.           viduals, this might be confusing as the dynamics is not
+                                                 On the other hand, looking at the non-equilibrium pro-               derived from an energy functional, as in physics. Individ-
+                                                 cess of such a model, several questions spontaneously                uals move solely in order to maximize their utility, with
+                                                 arise: Does the system fully segregate? What are the                 no regard to the welfare of the fellow neighbors. For ex-
+                                                 properties of the stationary state? If coarsening takes              ample, even if a displacement is beneficial to the mover,
+                                                 place in this system, does it fall in one of the known               this might make some of his neighbors unhappy with the
+                                                 universality classes?                                                composition of their new neighborhood. So a move may
+                                                                                                                      cause an increase of the number of unhappy individuals.
+                                                    In this Letter, we shed light on the static and dynam-            In the following, we focus on the static properties of the
+                                                 ical properties of the Schelling model in one and two di-            constrained model and the dynamical properties of the
+                                                 mensions, applying methods taken from different fields of            unconstrained one, showing that statistical physics allows
+                                                 statistical physics, such as (vacancy mediated) coarsen-             one to understand many aspects of the rich phenomenol-
+                                                 ing dynamics [7], diffusion-annihilation particle systems            ogy of the model. We shall use the 1d case to uncover
+                                                 [9], and kinetic constrained systems [10, 11].                       the main properties of the segregation process and show
+                                                 The model is the same investigated in Ref. [2]: individu-            that this provides key insight on the behavior of the 2d
+                                                 als are initially distributed at random on a line (d = 1) or         case.
+                                                 a square lattice (d = 2) of N = Ld sites. The occupation
+                                                 of each site i is described by a spin variable σi , taking              The constrained model - Let us first discuss the case
+                                                 values σi = 0 if the site is empty and σi = ±1 if the site           where only “condensation” moves, which increase the
+                                                 is occupied by an individual of type ±1. Let ρ0 = N0 /N              utility of the moving agent, are allowed. At each time
+                                                 and ρ± = N± /N be the densities of vacancies and of oc-              step, an individual is drawn at random and swapped
+                                                 cupied sites, of either type, respectively.                          with a randomly chosen vacancy if his utility increases.
+                                                 The general principle governing the dynamics is that an              If there is no such vacancy, the agent is not displaced.
+                                                 individual can tolerate at most a fraction f = f ∗ of his            This dynamics converges in a finite time to frozen states,
+                                                                                                                                    2
+
+                0.12                            m = 0.2 (a priori)       accommodate them (such as e.g. . . . + 0 + . . .). This
+                         a)                     m = 0.4 (a priori)
+                                                m = 0.2 (dynamic)        implies that the partition function has the form
+     u∞ (ρ0 )   0.08                            m = 0.4 (dynamic)
+                                                                                   ZL (h, µ, β) = Tr T0L + Tr T+L + Tr T−L        (2)
+                0.04                                                     where T0 generates all configurations with no unhappy
+                                                                         sites, while T+ and T− those with unhappy sites of type
+                   0
+                0.12                                                     + or −, respectively, but no corresponding vacancies.
+                                                   m = 0.2 (dyn.)
+                                                   m = 0.4 (dyn.)        For L ≫ 1, each term in Eq. (2) is dominated by the
+                                                                         largest eigenvalue λq (h, µ, β) of the corresponding matrix
+     u∞ (ρ0 )
+
+
+
+
+                0.08
+                                                                         Tq (q = 0, ±). Hence log ZL /L ∼     = maxq log λq (h, µ, β).
+                0.04                                                     The number of NE with m = ρ+ − ρ− and a density ρ0
+                                                            b)           of vacancies is given by eLS(m,ρ0 ;β=0) where the entropy
+                  0 -4                                                   S(m, ρ0 ; β) = maxh,µ,q [log λq (h, µ, β) − hm − µ(1 − ρ0 )]
+                               -3          -2       -1               0
+                  10          10          10
+                                          ρ0
+                                                 10              10      is obtained from λq via Legendre transform. This allows
+                                                                         us to access the statistical properties of NE depending
+FIG. 1: a) Density of unhappy spins u∞ in the blocked con-               on the various parameters of the problem.
+figurations of the constrained 1d model as a function of the             In particular, it is interesting to look at the behavior of
+density of vacancies ρ0 and for different values of magnetiza-           the static density u∞ = ∂β S(β = 0) of unhappy individ-
+tion m > 0. Solid lines are obtained with the transfer matrix            uals as a function of ρ0 . For ρ0 > ρ∗0 (m) the solution
+approach for the case of equal a priori weight; the dashed               is dominated by the configurations with no unhappy site
+lines are the results of the dynamical computation. b) The               (u∞ = 0, λ0 > λ± ) but the converse is true for small
+quantity u∞ (ρ0 ) computed dynamically for a 2d system of
+                                                                         density of vacancies [ρ0 < ρ∗0 (m)]. Indeed the density
+size L = 128.
+                                                                         u∞ (ρ0 ) of unhappy sites features a jump at ρ∗0 (Fig. 1a).
+                                                                         Such first order phase transition is typical of cases where
+called (Myopic) Nash Equilibria (NE), where no agent                     the partition sum can be separated in different compo-
+can find a better location in terms of utility given the                 nents as in Eq. (2). For m > 0 the leading contribution
+location chosen by the others [3, 4]. Segregation occurs                 to ZL comes from the term T+L , implying that NE are
+up to a finite length, both in d = 1 and 2.                              characterized by a finite density of majority type indi-
+In 1d, it is possible to investigate the blocked configu-                viduals who cannot find a suitable location. For m = 0,
+rations by means of a static approach [12], that consists                the symmetry between the two types of agents is spon-
+in considering the ensemble of such configurations with                  taneously broken for ρ0 < ρ∗0 (0), in the sense that a ran-
+equal a priori weight. The partition function for this en-               domly drawn NE will typically have a fraction u∞ > 0
+semble is                                                                of unhappy individuals of one type, all individuals of the
+                         X                                               other type being happy.
+          ZL (h, µ, β) =    ehM(σ)+µN (σ)+βU(σ)        (1)                  The results of the static approach qualitatively agree
+                                    σ∈C
+                                                                         with simulations, where blocked configurations are se-
+where C is the set of all blocked configurations σ =                     lected by the dynamics, starting from a random initial
+(σ1 , . . . , σL ) of size L, with σi P = 0, ± (with periodic            condition (see Fig. 1a). When we start from m =
+boundary conditions),P 2     M  (σ) =    i σi is the magnetiza-          ρ+ − ρ− 6= 0, we again observe a non-zero fraction of
+tion, N (σ) =            σ
+                        i i is the  number   of individuals and          unhappy individuals (u∞ > 0) of the majority type, for
+U (σ) is the number of unhappy individuals. The coef-                    small enough ρ0 . At odds with the static computation,
+ficient of the term proportional to v L(ρ+ −ρ− ) wL(ρ+ +ρ− )             i) the transition is continuous rather than discontinuous
+in ZL (ln v, ln w, 0) is the number of NE for a chain with               and ii) when m = 0 no spontaneous symmetry breaking
+Lρ+ individuals of one type and Lρ− individuals of the                   is observed. [13] [15]
+other type. ZL can be computed using the transfer ma-                       The same qualitative picture applies to the original two
+trix technique, following the same approach of Ref. [11].                dimensional case, with Moore neighborhood. In d = 2,
+In brief, one can write ZL = Tr T L , where the transfer                 the transfer matrix approach to the static problem be-
+matrix T relates the statistical weights of configurations               comes unfeasible. Progress can be done by MonteCarlo
+of length ℓ + 1 to those of configurations of length ℓ. In               simulations of an appropriately defined auxiliary model
+order to build configurations without constraints, T must                [13]. This shows the presence of a discontinuous transi-
+have elements T (σℓ−1 ,σℓ ),(σℓ ,σℓ+1 ) which depend on three            tion in u∞ as a function of ρ0 , similar to the one occur-
+consecutive spins, i.e. T is a 9 × 9 matrix [14].                        ring in 1d (not shown). Moreover, Fig. 1b shows that the
+It is important to realize that NE can be of three types                 u∞ (ρ0 ) curves produced by the dynamics of Schelling’s
+only. Either a configuration is blocked because there are                model have the same qualitative behavior of the 1d case.
+no unhappy sites, or because there are unhappy sites                        In the unconstrained model, at each time step a ran-
+with, say, σi = + but there are no vacancies which could                 domly chosen agent is relocated into a randomly chosen
+                                                                                                                                                                           3
+                     3
+                10
+                                                     0.2                                                        able neighborhood. For ρ0 ≃ 1, the leading contribution
+                                                    0.15
+                                                                                               u∞ (ρ0 )         is given by initial configurations of three occupied sites,
+                                                                                               n(ρ0 )
+                                                                                               linear fit       whose probability is 4[(1 − ρ0 )/2]3 , where the factor 4
+                                                     0.1
+                10
+                     2                                                                         cubic fit        accounts for the degeneracy of the possible types. Hence
+                                                    0.05
+                                                                                                                u(t) decays exponentially to u∞ = b/a ≃ (1 − ρ0 )3 /2,
+      n(t)/ρ0
+
+
+
+
+                                                      0
+                                                           0       0.2        0.4        0.6     0.8        1
+                                                                                                                which agrees very well with numerical simulations.
+                                                                                    ρ0
+                                                                                                                   A more elaborate analysis is instead necessary in or-
+                     1
+                10             ρ0 = 0.00001                                                                     der to explain the observed phenomenology in the limit
+                               ρ0 = 0.001
+                               ρ0 = 0.003
+                                                                                                                ρ0 → 0. It is convenient to think in terms of interfaces
+                               ρ0 = 0.01                                                                        between clusters of opposite spin values. These can be
+                 0                                                                                              thought of as particles, like in diffusion-limited annihi-
+                10        -6                   -4                         -2                           0
+                         10                   10
+                                                               2
+                                                                         10                        10           lation processes. For two adjacent clusters of opposite
+                                                     t ρ0                                                       spins, the leading process is the diffusion of interfaces,
+                                                                                                                e.g. + + − − − → + + 0 − − → + + + − −. The other
+FIG. 2: Scaling behavior of the density of interfaces n(t) ob-                                                  relevant processes are the creation and annihilation of
+served in the limit of low density of vacancies ρ0 for a 1d                                                     clusters of size one, i.e. unhappy spins. The annihilation
+system of size L = 106 and zero magnetization m = 0. The
+inset shows the behavior of the stationary value of the densi-
+                                                                                                                rate of unhappy spins is obviously ∝ n2 , whereas the cre-
+ties of unhappy spins and interfaces as a function of ρ0 .                                                      ation of interfaces involves “vacancy mediated” processes
+                                                                                                                of the type ++−−− → ++−0−. Here the displacement
+                                                                                                                of an individual makes one of his neighbors unhappy, and
+vacancy (long-range diffusion) when his utility does not                                                        the latter can in turn move in the bulk of a cluster of indi-
+decrease. No blocked configurations exist since individ-                                                        viduals of the other species. In the stationary state, the
+uals can always be relocated. For this reason, the sys-                                                         creation rate is proportional to the probability to find
+tem can enter a stationary regime in which the densities                                                        an empty site close to an interface, which is ρ0 n. The
+of unhappy individuals u(t) remain constant on average.                                                         balance condition ρ0 n ≈ n2 implies that the stationary
+We are thus interested in understanding the asymptotic                                                          interface density is n∞ ∝ ρ0 and hence that the creation
+properties of the dynamics, and characterizing the evo-                                                         rate is proportional to ρ20 .
+lution to the stationary state. We study these properties                                                          The solution to a problem of diffusion-limited annihi-
+in d = 1, 2 as a function of the density of vacancies ρ0 ,                                                      lation with input of particle pairs is well known [9] and it
+assuming m = 0.                                                                                                 leads to the following scaling form for the density of in-
+                                                                                                                                         1/δ
+In d = 1, for any ρ0 , u(t) has an initial decay followed                                                       terfaces, n(ρ0 , t) ∼ ρ0 ψ(ρ0 t1/∆ ), with ψ(x) → const
+by a stationary state with asymptotic value u∞ (ρ0 ). The                                                       for x → ∞ and ψ(x) → x−1/δ for x → 0. The in-
+initial decay is exponential for large densities of vacancies                                                   jection rate ρ20 implies δ = 1 and ∆ = 2, in perfect
+(ρ0 → 1), while it becomes power-law in the limit of van-                                                       agreement with numerical simulations. At ρ0 = 0+ (sin-
+ishing ρ0 . The density n(t) of interfaces between domains                                                      gle vacancy limit), the dynamics is purely diffusive, thus
+of unlike spins exhibits a similar behavior. Fig. 2 shows                                                       n(ρ0 = 0+ , t) ∼ t−1/z , with z = δ∆ = 2. In other words,
+that for ρ0 ≪ 1 the interface density follows the scaling                                                       the ρ0 → 0 limit can be considered as a critical point for
+law n(t) ∼ ρ0 ψ(ρ0 t1/2 ) with ψ(x) ∼ x−1 for x → 0 and                                                         the one-dimensional unconstrained Schelling model. In
+ψ(x) ∼ const for x → ∞. A similar power-law behavior                                                            this respect, the Schelling model for ρ0 > 0 produces a
+(u(t) ∼ t−3/2 ) is found for u(t) in this limit, but u(ρ0 , t)                                                  dynamics with the same universal features of finite tem-
+does not satisfy any scaling law.                                                                               perature coarsening dynamics in Ising like models with
+The behavior of the stationary densities as functions of                                                        non-conserved order parameter [9].
+ρ0 is reported in the inset of Fig. 2. Both u∞ and n∞                                                              Contrary to n(ρ0 , t), the density of unhappy individu-
+have a maximum at some value 0 < ρ∗0 < 1, then van-                                                             als does not follow a scaling form. Indeed one can write
+ish in the limits ρ0 → 0, 1. In particular, for ρ0 → 1,                                                         u(ρ0 , t) = −∂n(ρ0 = 0, t)/∂t + cρ0 n, with c > 0 a con-
+                              3
+u∞ (ρ0 ) vanishes as (1 − ρ0 ) , while in the opposite limit                                                    stant. The first term is the probability to have a cluster
+                       2                                                                                        of size one in the bulk of larger domains, whereas the sec-
+n∞ ∼ ρ0 and u∞ ∼ ρ0 .
+An explanation for the observed behavior of u∞ for                                                              ond arises from the creation of unhappy individuals close
+ρ0 ≈ 1 can be given in terms of a phenomenological dy-                                                          to interfaces (see above). For early times (t ≪ ρ−1   0 , as
+namics for u(t). This takes the form u̇ = −au + b where                                                         suggested by dimensional analysis) the first term domi-
+a and b describe processes which annihilate or create un-                                                       nates, hence u(ρ0 , t) ∼ t−3/2 , whereas u(ρ0 , t) converges
+happy sites, respectively. For ρ0 ≈ 1 an unhappy indi-                                                          to n2∞ (ρ0 ) for t ≫ ρ−1
+                                                                                                                                      0 .
+vidual with high probability becomes happy, once it is                                                             We now turn to discuss the two-dimensional uncon-
+displaced, hence a ≃ 1. Unhappy individuals are created                                                         strained dynamics, that was already studied in Ref. [2],
+in processes such as . . . + − − . . . → . . . + −0 . . . where a                                               where it was suggested that some coarsening phe-
+displaced site leaves one of his neighbors in an uncomfort-                                                     nomenon should take place. We remark that, in the dy-
+                                                                                                                                                   4
+
+                                                                                 state would be optimal, but it cannot be reached dy-
+            10
+                 -1
+                            single vac.
+                                                                       a)        namically, as the system remains trapped in a disordered
+     n(t)                   ρ0 = 0.01                                            state.
+                            ρ0 = 0.1
+             -2
+            10              ρ0 = 0.2
+                                                           -0.5
+                            ρ0 = 0.4                   t
+                            ρ0 = 0.6
+             -3                                                                     Conclusions - In summary, we have investigated both
+            10
+              10
+              0
+                      0
+                                     10
+                                       1
+                                           10
+                                               2                   3
+                                                                  10
+                                                                             4
+                                                                            10   analytically and numerically the static and dynamic
+            10                                                                   properties of the Schelling model of segregation in one-
+                 -1
+                                                                       b)        and two-dimensional systems. The constrained version
+            10            f* = 1/8                                               of the model presents non-trivial static properties char-
+     n(t)
+
+
+
+
+                          f* = 2/8
+             -2           f* = 3/8                                               acterized by the existence of a transition with symmetry
+            10            f* = 4/8
+                          f* = 5/8                 t
+                                                       -0.5                      breaking, whereas the unconstrained dynamics exhibit
+             -3
+                          f* = 6/8                                               coarsening typical of systems with non-conserved order
+            10        0                1       2                   3         4
+                 10                  10    10                     10        10   parameter. A further sharp transition takes place as the
+                                           t                                     tolerance threshold (f ∗ ) of individuals gets either very
+                                                                                 large or very small, with the system being trapped in
+FIG. 3: Density of interfaces n(t) in a 2d system of size
+L = 103 : a) f ∗ = 1/2, the coarsening process is present for                    disordered dynamical states.
+ρ0 < ρ̂0 ; b) the systems does not order for some values of the
+threshold f ∗ 6= 1/2.
+
+
+namics, voids are expected to be randomly distributed                             [1] T. C. Schelling, J. Math. Sociol. 1, 143 (1971); T.
+                                                                                      C. Schelling, Micromotives and Macrobehavior, Norton,
+in the system. If ρ0 is too large, a cluster of void sites
+                                                                                      New York (1978).
+starts percolating throughout the system, preventing the                          [2] D. Vinković and A. Kirman, Proc. Nat. Amer. Soc.
+growth of the clusters of spins [5] beyond a finite size. In                          103(51), 19261 (2006).
+a d = 2 square lattice with Moore neighborhood, the per-                          [3] R. Pancs and N. Vriend, J. Publ. Econ. 91, 1-24 (2007).
+colation transition takes place at ρ0 ≃ 0.407 [5]. Since                          [4] M. Pollicott, and H. Weiss, Adv. Appl. Math. 27, 17-49
+here voids can move we expect this value to be only a                                 (2001); S. Gerhold, L. Glebsky, C. Schneider, H. Weiss,
+lower bound for the real transition, that takes place at                              and B. Zimmermann. preprint 2006.
+                                                                                  [5] D. Stauffer and S. Solomon, arXiv:physics/0701051
+some 0.45 < ρ̂0 < 0.5. For ρ0 ≥ ρ̂0 we find that clusters
+                                                                                      (2007).
+grow up to a finite size depending on ρ0 but indepen-                             [6] J. D. Gunton, M. san Miguel, and P. S. Sahni, in Phase
+dent of the system size N [13]. In contrast, below the                                Transitions and Critical Phenomena, C. Domb and J.L.
+void percolation transition, we observe convergence to                                Lebowitz eds., Academic, New York (1983).
+a (quasi) ordered state, with two domains spanning the                            [7] A. J. Bray, Adv. in Phys. 51(2), 481 (2002).
+whole system. A clear coarsening process with the typ-                            [8] A.J. Bray, Phys. Rev. Lett. 62, 2841 (1989); A.J. Bray,
+ical length of clusters growing as t1/z with z = 2 (see                               Phys. Rev. B 41, 6724 (1990).
+                                                                                  [9] Z. Rácz, Phys. Rev. Lett. 55, 1707 (1985); A. A. Lush-
+Figure 3a) is observed for small ρ0 . Even if the magne-
+                                                                                      nikov, Phys. Lett. A 120, 135 (1987); T. O. Masser and
+tization is globally conserved, the value z = 2 correctly                             D. ben-Avraham, Phys. Rev. E 63, 066108 (2001).
+describes a coarsening process with non-conserved order                          [10] F. Ritort and P. Sollich, Adv. in Phys. 52(4), 219 (2002).
+parameter in agreement with our findings in 1d and with                          [11] G. De Smedt, C. Godrèche, and J.M. Luck, Eur. Phys. J.
+renormalization group results for domain-growth scaling                               B 32, 215 (2003); G. De Smedt, C. Godrèche, and J.M.
+in the presence of long-range diffusion [8].                                          Luck, Eur. Phys. J. B 27, 363 (2002).
+   Finally, it is interesting to discuss the behavior of the                     [12] S.F. Edwards, in Granular Matter: An Interdisciplinary
+                                                                                      Approach, ed. A. Mehta, Springer, New York (1994).
+unconstrained model as a function of the maximal frac-
+                                                                                 [13] L. Dall’Asta, C. Castellano, and M. Marsili, in prepara-
+tion f ∗ of unlike neighbors which individuals tolerate (so                           tion (2007).
+far equal to 1/2) in d > 1. Figure 3b shows that, for                            [14] Clearly T (p,q),(r,s) = 0 if r 6= q or if spin r = q in the
+ρ0 → 0, the coarsening process is robust against the vari-                            triplet . . . , p, r, s, . . . cannot appear in a NE configura-
+ation of f ∗ in a wide range around 1/2, as also found in                             tion. For example, T (−,+),(+,0) contains an unhappy +
+Ref. [2]. Segregation takes place even if individuals are                             site and it has to vanish if T is to generate NE without
+satisfied with as few as 2 neighbors of their own type. If                            unhappy individuals of type +.
+instead individuals are as tolerant as to be satisfied with                      [15] For m = 0 and ρ0 small the           √ stationary
+                                                                                                                                √       number of un-
+just one like neighbors, then no coarsening and no segre-                             happy sites scales as U = Lf ( Lρ0 ), with f (x) = 0
+                                                                                      for x > xc . The reason might be that the initial differ-
+gation takes place and the system remains in a dynamic                                ence ∆U in√     the number of unhappy individuals of the two
+disordered state. No coarsening takes place also when in-                             types is ∼ L for m = 0 (whereas it is ∼ L for m 6= 0)
+dividuals are extremely intolerant (see Fig. 3b). This is                             and that ∆U typically does not increase in the dynamics.
+somewhat remarkable, because indeed a fully segregated
+

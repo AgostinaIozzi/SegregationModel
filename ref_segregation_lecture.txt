@@ -1,0 +1,423 @@
+Models for social segregation and
+       cultural dynamics
+
+MSc Physics of Complex Systems and Biophysics
+
+                Josep Perelló
+
+                                            1
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Social segregation: Key messages and motivation from
+policy makers
+
+       1. Growing polarisation of the extremes which can be
+          addressed by inclusive and equitable policies.
+       2. Effective place-based policies look at the causes and
+          solutions to segregation that go beyond the
+          boundaries of the segregated area.
+       3. Integrated policies should take into account the
+          multiple factors in play in deprived neighbourhoods
+          (e.g. health, housing, ethnic, cultural).
+       4. Urban policies that promote diversity as a driving force
+          for innovation.
+
+ From: https://urban.jrc.ec.europa.eu/thefutureofcities/social-segregation#the-chapter         2
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Social segregation: Main features in Europe
+       •         Last 20 years: inequality among nations has diminished to some
+                 extent while the distribution of wealth within nations has become
+                 more unequal. Phenomenon also has a spatial aspect which
+                 manifests itself particularly in cities.
+
+       Definition: Urban segregation is the unequal distribution of
+       different social groups in the urban space, based mainly on
+       occupation, income and education, as well as on gender and
+       ethnicity.
+
+       •      The quality of life and number of healthy life years differ among
+              these groups, too. The widening gap between rich and poor is
+              leading to more segregation in European cities, with both groups
+              living in homogenous, separate and impermeable areas.
+ From: https://urban.jrc.ec.europa.eu/thefutureofcities/social-segregation#the-chapter         3
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Social segregation: Main features in Europe
+
+       Research on urban segregation is most often focused on
+       deprived areas.
+
+       Other recent topics that deserves attention:
+               o        'gated communities' in the sky by means of luxury
+                        apartment tower blocks.
+               o        'invisible segregation', informal and temporary settlement of
+                        refugees and migrants, not appearing in official statistics.
+
+       Wide variety of factors: housing, welfare...
+
+
+
+ From: https://urban.jrc.ec.europa.eu/thefutureofcities/social-segregation#the-chapter         4
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Social segregation: Main features in Europe
+
+       •         Socio-spatial segregation is not negative per se: high
+                 sense of local identity and cultural and social capital
+                 within a community.
+       •         Segregation can have a detrimental effect on cities’
+                 social stability and augment social fragmentation.
+                 Stigmatisation. Set in motion greater segregation and
+                 social exclusion.
+       •         Neighbourhoods suffer from multidimensional
+                 problems that reinforce each other. In many cases,
+                 deprived areas are those lacking access to public
+                 transport and services.
+
+ From: https://urban.jrc.ec.europa.eu/thefutureofcities/social-segregation#the-chapter         5
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Social segregation: Some key figures in Europe
+
+       •         In 2017, 112 million inhabitants (22%) at risk of
+                 poverty or social exclusion. 47 million people were
+                 living in cities.
+       •         Compared to 2014, the number of people living in
+                 vulnerable conditions in cities increased by 13 million.
+       •         Cities are places of high income inequality.
+       •         Cities in western Europe are among the least
+                 inclusive, given their relatively high shares of people
+                 living at risk of poverty and in low work intensity
+                 households, and/or high unemployment rates.
+       •         The likelihood of social exclusion is lower in the
+                 countryside.
+ From: https://urban.jrc.ec.europa.eu/thefutureofcities/social-segregation#the-chapter         6
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Social segregation: Some key figures in Europe
+       Segregation a dynamic phenomenon. In this sense, spatial dispersion can mirror a
+       process of socio-economic assimilation in the receiving society.
+
+       Housing – Growing faster than income. The single highest expenditure for Europeans.
+       Some major cities face a structural housing shortage with spiralling property prices and
+       rent in high-demand areas.
+
+       Migration – Migrants are one of the groups at major risk of exclusion in cities.
+       • The choice to settle close to networks of friends, relatives and members of the
+         same ethnic group
+       • Forced to live in more deprived areas due to a lack of jobs and affordable housing.
+       • Influenced by the allocation of public housing and, in the case of asylum seekers, by
+         establishing reception centres and explicit redistribution measures.
+       • Progressive abandonment of areas of high concentration of migrants by local
+         residents.
+
+       Health – Residents from socio-economically deprived neighbourhoods may experience
+       health disadvantages. Life expectancy in London can vary by some 20 years
+       depending on where you live.
+
+
+ From: https://urban.jrc.ec.europa.eu/thefutureofcities/social-segregation#the-chapter            7
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Schelling model to better understand social segregation
+
+
+
+
+       The emergence of an aggregate phenomenon that is
+       not directly foreseen from the individual behavior
+
+
+
+
+                                                                                               8
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Thomas Schelling (1921-2016)
+
+       •      American economist and professor of
+              foreign policy, national security, nuclear
+              strategy, and arms control at the
+              School of Public Policy at University of
+              Maryland, College Park.
+       •      Co-faculty at the New England
+              Complex Systems Institute.
+       •      Awarded the 2005 Nobel Memorial
+              Prize in Economic Sciences (with R
+              Aumann) for "having enhanced our
+              understanding of conflict and
+              cooperation through game-theory
+              analysis."
+                                                                                               Schelling, T. C. (1978). Micromotives
+                                                                                               and macrobehavior. WW Norton &
+                                                                                               Company.                              9
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Schelling model
+       Two types of agents might
+       represent different races,
+       ethnicity, economic status...
+
+       Two populations are initially
+       placed into random locations of
+       in a grid.
+
+       Each cell is either occupied by                                                         Schelling, T. C. (1971). Dynamic models of
+       an agent or is empty.                                                                   segregation. Journal of mathematical sociology, 1(2), 143-
+                                                                                               186. https://www.uzh.ch/cmsssl/suz/dam/jcr:00000000-
+                                                                                               68cb-72db-ffff-
+       A satisfied agent is one that is                                                        ffffff8071db/04.02%7B_%7Dschelling%7B_%7D71.pdf
+
+       surrounded by at least x                                                                Schelling, T. C. (1978). Micromotives and macrobehavior.
+                                                                                               WW Norton & Company.
+       percent of agents that are like
+       itself.
+                                                                                                                                                            10
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Schelling model
+       For example, if x = 30%, agent
+       i of type BLUE is satisfied if at
+       least 30% of its neighbors are
+       also A.
+
+       If fewer than 30% are BLUE,
+       then the agent is not satisfied,
+       and it will want to change its
+       location in the grid.
+                                                                                               An animation of Schelling's Model. It goes from
+       Every agent is fine with being                                                          uniformly random to segregated groups. CC BY-
+       in the minority as long as there                                                        SA 4.0
+
+       are at least 30% of similar
+       agents in adjacent cells.
+                                                                                                                                            11
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Schelling model
+       Try different simular with the
+       applet
+
+       “Similar”:10%, 25%, 30%, 35%,
+       50%; 75%, 90%                                                                           http://nifty.stanford.edu/2014/mccow
+                                                                                               n-schelling-model-segregation/
+       “Empty”: 10%, 25%, 50%, 75%
+
+       And discuss.
+
+
+
+
+                                                                                                                                      12
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Schelling extensions and analogies
+
+
+
+  Mathematical link between
+  Schelling‘s socio-economic model of
+  segregation and the physics of
+  clustering. Particle’s internal energy.
+  As a result cluster dynamics is driven
+  by the ‘‘surface tension’’ force. The
+  resultant segregated areas can be
+  very large and can behave like
+  spherical ‘‘liquid’’ droplets or as a
+  collection of static clusters in
+  ‘‘frozen’’ form.
+
+
+  Vinković, D., & Kirman, A. (2006). A physical analogue of the Schelling model. Proceedings of the National Academy of
+  Sciences, 103(51), 19261-19265. https://www.pnas.org/doi/pdf/10.1073/pnas.0609371103                                    13
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Schelling extensions and analogies
+
+
+
+  Mathematical link between
+  Schelling‘s socio-economic model of
+  segregation and the physics of
+  clustering. Particle’s internal energy.
+  As a result cluster dynamics is driven
+  by the ‘‘surface tension’’ force. The
+  resultant segregated areas can be
+  very large and can behave like
+  spherical ‘‘liquid’’ droplets or as a
+  collection of static clusters in
+  ‘‘frozen’’ form.
+
+
+  Vinković, D., & Kirman, A. (2006). A physical analogue of the Schelling model. Proceedings of the National Academy of
+  Sciences, 103(51), 19261-19265. https://www.pnas.org/doi/pdf/10.1073/pnas.0609371103                                    14
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Axelrod model: cultural dynamics
+
+       Culture: the set of individual attributes that are subject to social
+       influence.
+
+       Culture: something people learn from each other
+
+       •      people are more likely to interact with others who share many of
+              their cultural attributes, and
+       •      interactions tend to increase the number of cultural attributes
+              shared
+
+
+
+
+ Axelrod, R. (1997). The dissemination of culture: A model with local convergence and global polarization. Journal of conflict
+ resolution, 41(2), 203-226.                                                                                                     15
+ https://deepblue.lib.umich.edu/bitstream/handle/2027.42/67489/10.1177_0022002797041002001.pdf?sequence=2
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Axelrod model: cultural dynamics
+
+       There is a L×L square lattice of cells.
+
+       Each cell represents a stationary individual who is endowed with a
+       certain culture.
+
+       An individual's culture is characterised by a list of f features, or
+       dimensions of culture (e.g. language, religion, style of dress...); for
+       each feature there is a set of q traits, which are the alternative values
+       the feature may have.
+
+       All agents share the same value for f, and all features have the same
+       value q. Thus, individual i's culture is represented by a vector xi of f
+       variables, where each variable takes an integer value in the range [0,
+       q - 1].
+ Axelrod, R. (1997). The dissemination of culture: A model with local convergence and global polarization. Journal of conflict
+ resolution, 41(2), 203-226.                                                                                                     16
+ https://deepblue.lib.umich.edu/bitstream/handle/2027.42/67489/10.1177_0022002797041002001.pdf?sequence=2
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Axelrod model: cultural dynamics
+
+       Initially, individuals are assigned a random culture.
+       A time-step in the model is defined by the following activities:
+
+       1. One agent k (active) is selected at random.
+       2. One of agent k's neighbours is selected at random. Agent r
+       3. Agents k and r interact with probability equal to their cultural
+          similarity nkr/f, where nkr denotes the number of cultural features
+          for which agents k and r have the same trait.
+       4. The interaction consists in that active agent k selects at random
+          one of the f-nkr features on which the two agents differ, and
+          copies the passive agent r's trait.
+       5. The process outlined above continues until no cultural change
+          can occur.
+ Axelrod, R. (1997). The dissemination of culture: A model with local convergence and global polarization. Journal of conflict
+ resolution, 41(2), 203-226.                                                                                                     17
+ https://deepblue.lib.umich.edu/bitstream/handle/2027.42/67489/10.1177_0022002797041002001.pdf?sequence=2
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+Axelrod model: cultural dynamics
+
+       https://rf.mokslasplius.lt/axelrod-culture-dissemination-model/
+
+       Try with 1 feature.
+       Gradually add more features.
+       Gradually add more traits
+
+
+
+
+ Axelrod, R. (1997). The dissemination of culture: A model with local convergence and global polarization. Journal of conflict
+ resolution, 41(2), 203-226.                                                                                                     18
+ https://deepblue.lib.umich.edu/bitstream/handle/2027.42/67489/10.1177_0022002797041002001.pdf?sequence=2
+MSc Physics of Complex Systems and Biophysics
+Physics of Economic and Social Systems – Models for social segregation and cultural dynamics
+
+
+
+
+List of references
+       1. Axelrod, R. (1997). The dissemination of culture: A model with local convergence and global
+          polarization. Journal of conflict resolution, 41(2), 203-226.
+          https://deepblue.lib.umich.edu/bitstream/handle/2027.42/67489/10.1177_0022002797041002001
+          .pdf?sequence=2
+       2. Schelling, T. C. (1978). Micromotives and macrobehavior. WW Norton & Company.
+       3. Schelling, T. C. (1971). Dynamic models of segregation. Journal of mathematical sociology, 1(2),
+          143-186. https://www.uzh.ch/cmsssl/suz/dam/jcr:00000000-68cb-72db-ffff-
+          ffffff8071db/04.02%7B_%7Dschelling%7B_%7D71.pdf
+       4. Vinković, D., & Kirman, A. (2006). A physical analogue of the Schelling model. Proceedings of the
+          National Academy of Sciences, 103(51), 19261-19265.
+          https://www.pnas.org/doi/pdf/10.1073/pnas.0609371103
+
+
+
+
+                                                                                                              19
+
