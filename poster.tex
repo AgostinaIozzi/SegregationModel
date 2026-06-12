@@ -1,0 +1,379 @@
+% =====================================================================
+%  Poster: Statistical physics of the Schelling model of segregation
+%  Course: Physics of Economic and Social Systems
+%  MSc Physics of Complex Systems and Biophysics
+%
+%  Based on the a0poster portrait template provided with the course.
+%  Explains Dall'Asta, Castellano & Marsili, J. Phys. A 41, 224012 (2008)
+%  [arXiv:0707.1681], with original simulations and an original 2d phase
+%  diagram (see schelling_sim.py in the parent folder).
+% =====================================================================
+
+\documentclass[a0,portrait,usenames]{a0poster}
+
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+
+\usepackage[absolute]{textpos}
+\usepackage{graphicx,times}
+\usepackage{subcaption}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[english]{babel}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{mathrsfs}
+\usepackage{enumitem}
+\bibliographystyle{unsrtnat}
+
+% Boxes (kept from the template)
+\usepackage{tcolorbox}
+\tcbset{boxsep=1.5mm,top=2mm,bottom=2mm,left=3mm,right=3mm}
+\newtcolorbox{redbox}[1]{colback=orange!10!white,colframe=red!95!black,fonttitle=\LARGE,title={#1}}
+\newtcolorbox{greenbox}[1]{colback=green!10!white,colframe=green!95!black,fonttitle=\Huge,title={#1}}
+\newtcolorbox{graybox}[1]{colback=gray!10!white,colframe=gray!95!black,fonttitle=\Large,title={#1}}
+\newtcolorbox{mgbox}[1]{colback=magenta!10!white,colframe=magenta!95!black,fonttitle=\Large,title={#1}}
+\newtcolorbox{bluebox}[1]{colback=blue!10!white,colframe=blue!95!black,fonttitle=\Large,title={#1}}
+\newtcolorbox{bwbox}[1]{colback=white,colframe=black,fonttitle=\Large,title={#1}}
+\newtcolorbox{purplebox}[1]{colback=Plum!12!white,colframe=Purple!95!black,fonttitle=\Large,title={#1}}
+
+\let\Textsize\normalsize
+\def\Head#1{\noindent{\Large\color{NavyBlue} #1}\smallskip}
+\def\LHead#1{\noindent{\LARGE\color{NavyBlue} #1}\smallskip}
+\def\Subhead#1{\noindent{\large\color{NavyBlue} #1}}
+\def\Title#1{\noindent{\veryHuge \bf \color{red} #1}}
+\def\Curse#1{\noindent{\LARGE \bf \color{Purple} #1}}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\NN}{\mathbb{N}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\TT}{\mathbb{T}}
+\newcommand{\uu}{\mathbf{1}}
+\newcommand{\Tr}{\mathrm{Tr}}
+
+% Grid: 21 horizontal modules, 25 vertical modules.
+\TPGrid[40mm,40mm]{21}{25}
+
+\parindent=0pt
+\parskip=0.25\baselineskip
+
+\begin{document}
+
+% --------------------------------------------------------------------
+%  HEADER
+% --------------------------------------------------------------------
+\begin{textblock}{12.7}(0,0)
+\baselineskip=2.1\baselineskip
+\Title{Statistical physics of the Schelling model of segregation}
+\end{textblock}
+
+\begin{textblock}{8.0}(13.0,0)
+\baselineskip=1.55\baselineskip
+\Curse{Physics of Economic\\and Social Systems}\\[0.25cm]
+{\Large \bf \color{Purple} MSc in Physics of Complex Systems \& Biophysics}
+\end{textblock}
+
+\begin{textblock}{8}(13.0,2.55)
+\resizebox{5\TPHorizModule}{!}{\includegraphics{marca_pos_rgb.jpg}}
+\end{textblock}
+
+\begin{textblock}{12.5}(0,2.45)
+\baselineskip=1.3\baselineskip
+\LHead{Based on L.\ Dall'Asta, C.\ Castellano \& M.\ Marsili,}
+{\Large \emph{J.\ Phys.\ A: Math.\ Theor.} \textbf{41}, 224012 (2008)
+[arXiv:0707.1681].}\\[0.15cm]
+{\large All simulations, the $1d$ data collapse and the
+$(\rho_0,f^*)$ phase diagram are \textbf{original}, from our own
+\texttt{Python} code (\texttt{schelling\_sim.py}).}
+\end{textblock}
+
+% --------------------------------------------------------------------
+%  ABSTRACT (full width)
+% --------------------------------------------------------------------
+\begin{textblock}{20.4}(0.3,3.75)
+\begin{greenbox}{Abstract}
+\large
+In 1971 the economist \textbf{T.\,C.\ Schelling} showed that a \emph{mild}
+individual preference for like neighbours can drive a society to
+\textbf{macroscopic residential segregation} -- a paradigm of how
+``micromotives'' generate unexpected ``macrobehaviour''. Dall'Asta, Castellano
+and Marsili recast this socio-economic model into \textbf{statistical physics}:
+empty sites become mobile vacancies and the two groups $\pm1$ spins. The
+\emph{constrained} (``solid'') model freezes into \textbf{myopic Nash
+equilibria} with a \emph{first-order} static transition, which we recover from
+an exact \textbf{transfer matrix}; the \emph{unconstrained} (``liquid'') model
+\emph{coarsens} like an Ising magnet with non-conserved order parameter, ruled
+by \textbf{diffusion-limited annihilation} ($z=2$). We reproduce, with our own
+simulations, the $1d$ scaling collapse $n(t)\sim\rho_0\,\psi(\rho_0 t^{1/2})$
+and the $2d$ growth law $L(t)\sim t^{1/2}$, and we add an \textbf{original
+$(\rho_0,f^*)$ phase diagram} mapping the segregated phase, the two disordered
+phases (too tolerant / too intolerant) and the \emph{void-percolation}
+boundary $\rho_0\simeq0.41$.
+\end{greenbox}
+\end{textblock}
+
+% ====================================================================
+%  LEFT COLUMN
+% ====================================================================
+
+% ---- Introduction & motivation ----
+\begin{textblock}{10}(0,6.0)
+\begin{redbox}{Context \& Motivation}
+\normalsize
+Segregation is one of the most studied facts of urban life: groups defined by
+income, ethnicity or education end up in homogeneous, separate areas. The
+striking point Schelling made is that this \emph{does not} require intolerance
+or any external force.
+\begin{itemize}\setlength\itemsep{2pt}
+  \item Individuals have only a \textbf{weak} preference for like neighbours.
+  \item Yet the \emph{collective} outcome is strong segregation: ``\emph{an
+        aggregate phenomenon not directly foreseen from individual
+        behaviour}''.
+\end{itemize}
+
+\begin{bluebox}{Why a physicist cares}
+\normalsize
+The Schelling model is a \textbf{spin--vacancy exchange} system. Its
+phenomenology -- domain growth, surface tension, percolation, frozen
+glassy states -- is exactly the toolbox of non-equilibrium statistical
+mechanics. \emph{But there is a crucial subtlety:}
+\smallskip
+
+\begin{center}
+\fbox{\parbox{0.92\textwidth}{\large\centering
+\textbf{There is no energy / no Hamiltonian.}\\
+Agents maximise their \emph{own} utility, ignoring neighbours' welfare, so
+a move can \emph{increase} the global number of unhappy individuals. The
+dynamics is \textbf{not} a gradient descent of any functional.}}
+\end{center}
+\end{bluebox}
+
+\begin{purplebox}{A timeline of the idea}
+\normalsize
+\begin{description}[align=left,labelwidth=0.13\textwidth]
+  \item[\textcolor{magenta}{1971}] Schelling, \emph{Dynamic models of
+        segregation} (\emph{Micromotives \& Macrobehavior}, 1978; Nobel 2005).
+  \item[\textcolor{magenta}{2006}] Vinkovi\'c \& Kirman: segregated regions as
+        liquid droplets driven by ``surface tension''.
+  \item[\textcolor{magenta}{2007}] Stauffer \& Solomon: link to the
+        \textbf{Ising} model.
+  \item[\textcolor{magenta}{2008}] \textbf{Dall'Asta, Castellano \& Marsili}:
+        full statistical-physics solution (this work).
+\end{description}
+\end{purplebox}
+\end{redbox}
+\end{textblock}
+
+% ---- The model ----
+\begin{textblock}{10}(0,12.5)
+\begin{redbox}{The model in one slide}
+\normalsize
+On a line ($d=1$) or a square lattice ($d=2$, \textbf{Moore} neighbourhood) of
+$N=L^d$ sites, each site carries a spin
+\[
+\sigma_i\in\{0,+1,-1\}, \qquad
+\rho_0=\tfrac{N_0}{N},\;\; \rho_\pm=\tfrac{N_\pm}{N},\;\;
+m=\rho_+-\rho_- .
+\]
+An agent is \textbf{unhappy} (utility $0$) if a fraction $f>f^*$ of its
+\emph{occupied} neighbours is unlike it (default $f^*=1/2$, Schelling);
+otherwise it is \textbf{happy}. Vacancy exchange conserves $m$ globally, not
+locally.
+\smallskip
+
+\begin{graybox}{Two dynamics}
+\normalsize
+\begin{description}[align=left,labelwidth=0.16\textwidth]
+  \item[\textcolor{red}{Constrained}] (``solid'') only \emph{unhappy} agents
+        move, and only to a vacancy where they become \emph{happy}. The system
+        \textbf{freezes} into \emph{myopic Nash equilibria} (NE).
+  \item[\textcolor{red}{Unconstrained}] (``liquid'') any agent may relocate to a
+        random vacancy provided its utility \emph{does not decrease}. No frozen
+        states: the system reaches a \textbf{stationary} regime.
+\end{description}
+\end{graybox}
+
+\begin{bwbox}{Order parameters}
+\normalsize
+\[
+u(t)=\text{unhappy-site density},\qquad
+n(t)=\text{interface density (unlike pairs).}
+\]
+\end{bwbox}
+\end{redbox}
+\end{textblock}
+
+% ---- Constrained static result ----
+\begin{textblock}{10}(0,16.95)
+\begin{redbox}{Constrained model: a first-order static transition}
+\normalsize
+\textbf{Idea (Edwards flat measure).} Count \emph{all} blocked configurations
+$\sigma$ with \emph{equal a-priori weight}. With fields $h$ (magnetisation),
+$\mu$ (particles) and $\beta$ (unhappy sites),
+\[
+Z_L(h,\mu,\beta)=\sum_{\sigma\in\mathcal C} e^{hM(\sigma)+\mu N(\sigma)+\beta U(\sigma)} .
+\]
+\textbf{Transfer matrix.} A NE is one of only three types, so the partition
+sum splits and is dominated by the largest eigenvalue of each block:
+$Z_L=\Tr T_0^{L}+\Tr T_+^{L}+\Tr T_-^{L}$. The entropy $S(m,\rho_0)$ follows
+by Legendre transform, and $u_\infty=\partial_\beta S|_{\beta=0}$.
+\smallskip
+
+\begin{mgbox}{Result + our reconstruction}
+\normalsize
+For $\rho_0>\rho_0^*(m)$ the happy block $T_0$ wins ($u_\infty=0$); below it
+$T_+$ wins and a finite fraction of the \emph{majority} stays frozen-unhappy.
+Hence $u_\infty(\rho_0)$ \textbf{jumps}: a \emph{first-order} transition. Our
+own $9\times9$ matrix (lines) matches the frozen states reached by the dynamics
+(symbols); finite size softens the jump into a crossover (Fig.\,1).
+\end{mgbox}
+
+\begin{center}
+\includegraphics[width=0.33\textwidth]{fig_static_1d.pdf}\\
+{\normalsize\textbf{Fig.\,1.} Transfer matrix (lines) vs.\ frozen states
+reached by the dynamics (symbols).}
+\end{center}
+\end{redbox}
+\end{textblock}
+
+% ====================================================================
+%  RIGHT COLUMN
+% ====================================================================
+
+% ---- Unconstrained 1d scaling ----
+\begin{textblock}{10}(11,6.0)
+\begin{redbox}{Unconstrained model: coarsening \& scaling ($d=1$)}
+\normalsize
+Think of the domain walls between $+$ and $-$ clusters as \textbf{particles}.
+Three elementary processes control them:
+\begin{itemize}\setlength\itemsep{1pt}
+  \item \textbf{Diffusion} of an interface: $++\!-\!-\,\to\,+\!+0-\,\to\,+\!+\!+\!-$.
+  \item \textbf{Annihilation} of two interfaces (an isolated unhappy spin):
+        rate $\propto n^2$.
+  \item \textbf{Vacancy-mediated creation} of a pair near an interface:
+        rate $\propto \rho_0 n$.
+\end{itemize}
+Balancing creation and annihilation, $\rho_0 n\approx n^2$, gives the
+stationary interface density $\boxed{n_\infty\propto\rho_0}$ and an injection
+rate $\propto\rho_0^2$. This is \textbf{diffusion-limited annihilation with
+pair input}, a solved problem:
+\[
+n(\rho_0,t)\sim \rho_0^{1/\delta}\,\psi\!\big(\rho_0 t^{1/\Delta}\big),
+\quad \delta=1,\ \Delta=2,\ z=\delta\Delta=2 ,
+\]
+with $\psi(x)\to$ const for $x\to\infty$ and $\psi(x)\sim x^{-1}$ for $x\to0$.
+The limit $\rho_0\to0^+$ is a \textbf{critical point}: pure diffusion gives
+$n\sim t^{-1/z}=t^{-1/2}$ and $u(t)\sim t^{-3/2}$.
+
+\begin{bluebox}{Our data collapse}
+\normalsize
+We simulated chains of $L=2\times10^5$ sites at $m=0$ for
+$\rho_0\in\{10^{-3},3\!\times\!10^{-3},10^{-2},3\!\times\!10^{-2}\}$. Rescaling
+$n/\rho_0$ versus $\rho_0 t^{1/2}$ collapses all curves onto the master function
+$\psi$, with the predicted $x^{-1}$ branch (Fig.\,2, right). This is a direct,
+\emph{independent} confirmation of the $\delta=1,\Delta=2,z=2$ universality.
+\end{bluebox}
+
+\begin{center}
+\includegraphics[width=0.99\textwidth]{fig_scaling_1d.pdf}\\
+{\large\textbf{Fig.\,2.} \emph{Left}: raw interface decay $n(t)$.
+\emph{Right}: collapse $n/\rho_0=\psi(\rho_0 t^{1/2})$ with the
+$\psi(x)\sim x^{-1}$ asymptote (dashed). Our reconstruction of Fig.\,2.}
+\end{center}
+\end{redbox}
+\end{textblock}
+
+% ---- 2d coarsening ----
+\begin{textblock}{10}(11,12.5)
+\begin{redbox}{Two dimensions: segregation as domain growth}
+\normalsize
+In $d=2$ the model \emph{coarsens}: like-agent domains grow as
+$L(t)\sim t^{1/z}$ with $z=2$ -- the \textbf{non-conserved} value, even though
+$m$ is globally conserved.
+
+\begin{center}
+\includegraphics[width=0.74\textwidth]{fig_snapshots_2d.pdf}\\
+{\normalsize\textbf{Fig.\,3.} Our $2d$ run ($L=100$, $\rho_0=0.05$,
+$f^*=1/2$): random mixing $\to$ large single-colour domains.}
+\end{center}
+
+\begin{graybox}{Void percolation sets a length scale}
+\normalsize
+If $\rho_0$ is \emph{too large}, vacancies \textbf{percolate} and cut the
+lattice, so domains stop at finite size. The Moore lower bound is
+$\rho_0\simeq0.407$; since voids move, $0.45<\hat\rho_0<0.5$. Below it,
+$L(t)\sim t^{1/2}$ (Fig.\,4); above, the length saturates.
+\end{graybox}
+
+\begin{center}
+\includegraphics[width=0.345\textwidth]{fig_coarsening_2d.pdf}\\
+{\normalsize\textbf{Fig.\,4.} $L(t)\propto1/n(t)$: $t^{1/2}$ growth (dashed)
+below percolation; arrest at large $\rho_0$.}
+\end{center}
+\end{redbox}
+\end{textblock}
+
+% ---- Original extension: phase diagram ----
+\begin{textblock}{10}(11,18.15)
+\begin{redbox}{Original extension: the $(\rho_0,f^*)$ phase diagram}
+\normalsize
+The paper notes segregation dies for \emph{very tolerant} ($f^*\!\to\!1$) or
+\emph{very intolerant} ($f^*\!\to\!0$) agents, and that large $\rho_0$ destroys
+order. \textbf{We make this quantitative}: scanning the $(\rho_0,f^*)$ plane
+(order parameter $1-n_{\rm fin}/n_{\rm rnd}$) we find a wide \textbf{ordered
+tongue} ($0.3\lesssim f^*\lesssim0.7$), fading as vacancies percolate, flanked
+by two disordered phases -- unifying these observations on one map.
+\begin{center}
+\includegraphics[width=0.44\textwidth]{fig_phase_2d.pdf}\\
+{\normalsize\textbf{Fig.\,5.} \emph{Our} phase diagram. Bright = segregated;
+red line: void percolation $\rho_0\simeq0.41$; orange: the $f^*=1/2$ cut.}
+\end{center}
+\end{redbox}
+\end{textblock}
+
+% ====================================================================
+%  BOTTOM: conclusions + self-reflection + references (full width split)
+% ====================================================================
+\begin{textblock}{10}(0,23.2)
+\begin{greenbox}{Conclusions \& self-reflection}
+\normalsize
+\begin{itemize}\setlength\itemsep{2pt}
+  \item \textbf{Static (constrained):} frozen Nash equilibria with a
+        \emph{first-order} transition in $u_\infty(\rho_0)$, captured by an
+        exact transfer matrix.
+  \item \textbf{Dynamic (unconstrained):} Ising-like coarsening,
+        $z=2$, diffusion-limited annihilation; $\rho_0\to0$ is critical.
+  \item \textbf{Our additions:} independent $1d$ data collapse, $2d$ growth
+        law, and a \emph{new} $(\rho_0,f^*)$ phase diagram.
+  \item \textbf{Reflection \& limits:} ``energy'' is only an analogy (no
+        Hamiltonian); results assume \emph{infinite-range} moves and
+        $f^*=1/2$. A natural next step is local moves and the
+        Axelrod--Schelling coupling of \emph{culture} with mobility
+        (Gracia-L\'azaro \emph{et al.}, 2009).
+\end{itemize}
+\end{greenbox}
+\end{textblock}
+
+\begin{textblock}{10}(11,23.2)
+\begin{bwbox}{References}
+\small
+\begin{enumerate}[leftmargin=*]\setlength\itemsep{1pt}
+  \item L.\ Dall'Asta, C.\ Castellano, M.\ Marsili, \emph{J.\ Phys.\ A}
+        \textbf{41}, 224012 (2008); arXiv:0707.1681.
+  \item T.\,C.\ Schelling, \emph{J.\ Math.\ Sociol.} \textbf{1}, 143 (1971);
+        \emph{Micromotives and Macrobehavior}, Norton (1978).
+  \item D.\ Vinkovi\'c, A.\ Kirman, \emph{PNAS} \textbf{103}(51), 19261 (2006).
+  \item D.\ Stauffer, S.\ Solomon, \emph{Eur.\ Phys.\ J.\ B} \textbf{57}, 473
+        (2007); arXiv:physics/0701051.
+  \item L.\ Gauvin, J.\ Vannimenus, J.-P.\ Nadal, \emph{Eur.\ Phys.\ J.\ B}
+        \textbf{70}, 293 (2009); arXiv:0903.4694.
+  \item C.\ Gracia-L\'azaro \emph{et al.}, \emph{Phys.\ Rev.\ E} \textbf{80},
+        046123 (2009); arXiv:0907.2360.
+  \item T.\ Rogers, A.\,J.\ McKane, \emph{J.\ Stat.\ Mech.} P07006 (2011).
+\end{enumerate}
+\end{bwbox}
+\end{textblock}
+
+\end{document}
