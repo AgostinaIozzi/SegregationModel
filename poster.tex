@@ -75,9 +75,9 @@
 {\Large \bf \color{Purple} MSc in Physics of Complex Systems \& Biophysics}
 \end{textblock}
 
-\begin{textblock}{8}(13.0,2.55)
-\resizebox{5\TPHorizModule}{!}{\includegraphics{marca_pos_rgb.jpg}}
-\end{textblock}
+% \begin{textblock}{8}(13.0,2.55)
+% \resizebox{5\TPHorizModule}{!}{\includegraphics{marca_pos_rgb../img/jpg}}
+% \end{textblock}
 
 \begin{textblock}{12.5}(0,2.45)
 \baselineskip=1.3\baselineskip
@@ -231,7 +231,7 @@ own $9\times9$ matrix (lines) matches the frozen states reached by the dynamics
 \end{mgbox}
 
 \begin{center}
-\includegraphics[width=0.33\textwidth]{fig_static_1d.pdf}\\
+\includegraphics[width=0.33\textwidth]{./img/fig_static_1d.pdf}\\
 {\normalsize\textbf{Fig.\,1.} Transfer matrix (lines) vs.\ frozen states
 reached by the dynamics (symbols).}
 \end{center}
@@ -249,11 +249,9 @@ reached by the dynamics (symbols).}
 Think of the domain walls between $+$ and $-$ clusters as \textbf{particles}.
 Three elementary processes control them:
 \begin{itemize}\setlength\itemsep{1pt}
-  \item \textbf{Diffusion} of an interface: $++\!-\!-\,\to\,+\!+0-\,\to\,+\!+\!+\!-$.
-  \item \textbf{Annihilation} of two interfaces (an isolated unhappy spin):
-        rate $\propto n^2$.
-  \item \textbf{Vacancy-mediated creation} of a pair near an interface:
-        rate $\propto \rho_0 n$.
+  \item \textbf{Diffusion} of an interface: \includegraphics[scale = 0.1]{./img/Picture1.pdf}$\,\to\,$ \includegraphics[scale = 0.1]{./img/Picture2.pdf} $\,\to\,$\includegraphics[scale = 0.1]{./img/Picture3.pdf}
+  \item \textbf{Annihilation} of two interfaces: \includegraphics[scale = 0.1]{./img/Picture4.pdf}$\,\to\,$ \includegraphics[scale = 0.1]{./img/Picture5.pdf}  $\;$ rate $\propto n^2$.
+  \item \textbf{Vacancy-mediated creation}: \includegraphics[scale = 0.3]{./img/Picture6.pdf}$\,\to\,$ \includegraphics[scale = 0.3]{./img/Picture7.pdf} $\,\to\,$ \includegraphics[scale = 0.3]{./img/Picture8.pdf}  $\;$ $\propto \rho_0 n$.
 \end{itemize}
 Balancing creation and annihilation, $\rho_0 n\approx n^2$, gives the
 stationary interface density $\boxed{n_\infty\propto\rho_0}$ and an injection
@@ -272,12 +270,11 @@ $n\sim t^{-1/z}=t^{-1/2}$ and $u(t)\sim t^{-3/2}$.
 We simulated chains of $L=2\times10^5$ sites at $m=0$ for
 $\rho_0\in\{10^{-3},3\!\times\!10^{-3},10^{-2},3\!\times\!10^{-2}\}$. Rescaling
 $n/\rho_0$ versus $\rho_0 t^{1/2}$ collapses all curves onto the master function
-$\psi$, with the predicted $x^{-1}$ branch (Fig.\,2, right). This is a direct,
-\emph{independent} confirmation of the $\delta=1,\Delta=2,z=2$ universality.
+$\psi$, with the predicted $x^{-1}$ branch (Fig.\,2, right). This is a confirmation of the $\delta=1,\Delta=2,z=2$ universality.
 \end{bluebox}
 
 \begin{center}
-\includegraphics[width=0.99\textwidth]{fig_scaling_1d.pdf}\\
+\includegraphics[width=0.99\textwidth]{./img/fig_scaling_1d.pdf}\\
 {\large\textbf{Fig.\,2.} \emph{Left}: raw interface decay $n(t)$.
 \emph{Right}: collapse $n/\rho_0=\psi(\rho_0 t^{1/2})$ with the
 $\psi(x)\sim x^{-1}$ asymptote (dashed). Our reconstruction of Fig.\,2.}
@@ -294,7 +291,7 @@ $L(t)\sim t^{1/z}$ with $z=2$ -- the \textbf{non-conserved} value, even though
 $m$ is globally conserved.
 
 \begin{center}
-\includegraphics[width=0.74\textwidth]{fig_snapshots_2d.pdf}\\
+\includegraphics[width=0.74\textwidth]{./img/fig_snapshots_2d.pdf}\\
 {\normalsize\textbf{Fig.\,3.} Our $2d$ run ($L=100$, $\rho_0=0.05$,
 $f^*=1/2$): random mixing $\to$ large single-colour domains.}
 \end{center}
@@ -304,11 +301,11 @@ $f^*=1/2$): random mixing $\to$ large single-colour domains.}
 If $\rho_0$ is \emph{too large}, vacancies \textbf{percolate} and cut the
 lattice, so domains stop at finite size. The Moore lower bound is
 $\rho_0\simeq0.407$; since voids move, $0.45<\hat\rho_0<0.5$. Below it,
-$L(t)\sim t^{1/2}$ (Fig.\,4); above, the length saturates.
+$L(t)\sim t^{1/2}$ (Fig.\,4); above, the length saturates to a value depending on $\rho_0$ but not $N$.
 \end{graybox}
 
 \begin{center}
-\includegraphics[width=0.345\textwidth]{fig_coarsening_2d.pdf}\\
+\includegraphics[width=0.345\textwidth]{./img/fig_percolation_arrest_2d.pdf}\\
 {\normalsize\textbf{Fig.\,4.} $L(t)\propto1/n(t)$: $t^{1/2}$ growth (dashed)
 below percolation; arrest at large $\rho_0$.}
 \end{center}
@@ -316,22 +313,7 @@ below percolation; arrest at large $\rho_0$.}
 \end{textblock}
 
 % ---- Original extension: phase diagram ----
-\begin{textblock}{10}(11,18.15)
-\begin{redbox}{Original extension: the $(\rho_0,f^*)$ phase diagram}
-\normalsize
-The paper notes segregation dies for \emph{very tolerant} ($f^*\!\to\!1$) or
-\emph{very intolerant} ($f^*\!\to\!0$) agents, and that large $\rho_0$ destroys
-order. \textbf{We make this quantitative}: scanning the $(\rho_0,f^*)$ plane
-(order parameter $1-n_{\rm fin}/n_{\rm rnd}$) we find a wide \textbf{ordered
-tongue} ($0.3\lesssim f^*\lesssim0.7$), fading as vacancies percolate, flanked
-by two disordered phases -- unifying these observations on one map.
-\begin{center}
-\includegraphics[width=0.44\textwidth]{fig_phase_2d.pdf}\\
-{\normalsize\textbf{Fig.\,5.} \emph{Our} phase diagram. Bright = segregated;
-red line: void percolation $\rho_0\simeq0.41$; orange: the $f^*=1/2$ cut.}
-\end{center}
-\end{redbox}
-\end{textblock}
+
 
 % ====================================================================
 %  BOTTOM: conclusions + self-reflection + references (full width split)

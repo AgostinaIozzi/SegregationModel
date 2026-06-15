@@ -48,7 +48,7 @@ from numba import njit
 # --------------------------------------------------------------------------- #
 #  Global style / output                                                       #
 # --------------------------------------------------------------------------- #
-OUTDIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Poster sample")
+OUTDIR = "./img"
 os.makedirs(OUTDIR, exist_ok=True)
 
 plt.rcParams.update(
@@ -719,19 +719,97 @@ def plot_phase_diagram_2d(rho0_vals, fstar_vals, order):
     fig.savefig(os.path.join(OUTDIR, "fig_phase_2d.pdf"))
     plt.close(fig)
 
+def run_percolation_arrest_2d():
+    """
+    Tests the coarsening behavior across the dynamic void percolation boundary.
+    Expects L(t) ~ t^{1/2} for rho0 < 0.45 (growth).
+    Expects L(t) -> constant for rho0 > 0.50 (arrest).
+    """
+    rng = np.random.default_rng(RNG_SEED + 3)
+    L = 300  # Slightly larger to delay finite-size effects for the growing clusters
+    sweeps_max = 2000
+    sample = np.unique(np.logspace(0, np.log10(sweeps_max), 30).astype(np.int64))
+    
+    # Span from deep in the coarsening regime to deep in the arrested regime
+    test_rhos = [0.20, 0.40, 0.48, 0.55, 0.65]
+    results = {}
+    
+    print(f"Running percolation arrest test for L={L}...")
+    for rho0 in test_rhos:
+        print(f"  Simulating rho0 = {rho0}...")
+        grid = init_grid_2d(L, rho0, 0.0, rng)
+        nvals = []
+        done = 0
+        for target in sample:
+            steps = int((target - done) * L * L)
+            if steps > 0:
+                unconstrained_dynamics_2d(
+                    grid, steps, 0.5, int(rng.integers(1 << 30))
+                )
+                done = target
+            n_if = interface_density_2d(grid)
+            nvals.append(n_if)
+        results[rho0] = (sample.astype(float), np.array(nvals))
+        
+    return results, L
+
+def plot_percolation_arrest_2d(results, L):
+    fig, ax = plt.subplots(figsize=(8.0, 5.8))
+    
+    # Use a diverging colormap to distinguish below/above threshold
+    cmap = plt.cm.coolwarm(np.linspace(0.0, 1.0, len(results)))
+    
+    for (rho0, (t, n_if)), col in zip(sorted(results.items()), cmap):
+        Lc = 1.0 / np.maximum(n_if, 1e-9)
+        
+        # Highlight regimes in the legend
+        if rho0 < 0.45:
+            label = fr"$\rho_0={rho0:.2f}$ (Coarsening)"
+            ls = "-"
+        elif rho0 > 0.50:
+            label = fr"$\rho_0={rho0:.2f}$ (Arrested)"
+            ls = "-."
+        else:
+            label = fr"$\rho_0={rho0:.2f}$ (Boundary)"
+            ls = "--"
+            
+        ax.loglog(t, Lc, marker="o", ms=4, linestyle=ls, color=col, label=label)
+        
+    # Reference line for z=2 coarsening
+    tref = np.logspace(0.5, 3.2, 50)
+    ax.loglog(tref, 1.5 * tref ** 0.5, "k--", lw=2.0, label=r"$L \sim t^{1/2}$ ($z=2$)")
+    
+    ax.set_xlabel(r"time $t$ (sweeps)")
+    ax.set_ylabel(r"characteristic length $L(t) \propto 1/n(t)$")
+    ax.set_title("Domain Growth vs. Arrest via Void Percolation")
+    ax.legend(loc="lower right", fontsize=11)
+    
+    out_path = os.path.join(OUTDIR, "fig_percolation_arrest_2d.pdf")
+    fig.savefig(out_path)
+    plt.close(fig)
+    print(f"Saved percolation arrest figure to: {out_path}")
+
 
 # =========================================================================== #
 def main():
     np.random.seed(RNG_SEED)
     plot_static_1d()
-    curves = run_scaling_1d()
-    plot_scaling_1d(curves)
-    snaps, times, L2, rho02 = run_snapshots_2d()
-    plot_snapshots_2d(snaps, times, L2, rho02)
-    results, Lc = run_coarsening_2d()
-    plot_coarsening_2d(results, Lc)
-    rho0_vals, fstar_vals, order = run_phase_diagram_2d()
-    plot_phase_diagram_2d(rho0_vals, fstar_vals, order)
+
+    # curves = run_scaling_1d()
+    # plot_scaling_1d(curves)
+
+    # snaps, times, L2, rho02 = run_snapshots_2d()
+    # plot_snapshots_2d(snaps, times, L2, rho02)
+
+    # results, Lc = run_coarsening_2d()
+    # plot_coarsening_2d(results, Lc)
+
+    # rho0_vals, fstar_vals, order = run_phase_diagram_2d()
+    # plot_phase_diagram_2d(rho0_vals, fstar_vals, order)
+    # New Percolation Test
+    results_arrest, L_arrest = run_percolation_arrest_2d()
+    plot_percolation_arrest_2d(results_arrest, L_arrest)
+
     print("All figures written to:", OUTDIR)
 
 
