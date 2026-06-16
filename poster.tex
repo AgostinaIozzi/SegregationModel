@@ -274,7 +274,7 @@ $\psi$, with the predicted $x^{-1}$ branch (Fig.\,2, right). This is a confirmat
 \end{bluebox}
 
 \begin{center}
-\includegraphics[width=0.99\textwidth]{./img/fig_scaling_1d.pdf}\\
+\includegraphics[width=0.95\textwidth]{./img/fig_scaling_1d.pdf}\\
 {\large\textbf{Fig.\,2.} \emph{Left}: raw interface decay $n(t)$.
 \emph{Right}: collapse $n/\rho_0=\psi(\rho_0 t^{1/2})$ with the
 $\psi(x)\sim x^{-1}$ asymptote (dashed). Our reconstruction of Fig.\,2.}
@@ -283,7 +283,8 @@ $\psi(x)\sim x^{-1}$ asymptote (dashed). Our reconstruction of Fig.\,2.}
 \end{textblock}
 
 % ---- 2d coarsening ----
-\begin{textblock}{10}(11,12.5)
+% Increased Y-coordinate from 12.5 to 14.5 to give the block above more room
+\begin{textblock}{10}(11,14.5) 
 \begin{redbox}{Two dimensions: segregation as domain growth}
 \normalsize
 In $d=2$ the model \emph{coarsens}: like-agent domains grow as
@@ -296,19 +297,25 @@ $m$ is globally conserved.
 $f^*=1/2$): random mixing $\to$ large single-colour domains.}
 \end{center}
 
-\begin{graybox}{Void percolation sets a length scale}
+% Minipages used to place the text box and the figure side-by-side
+\begin{minipage}[c]{0.48\textwidth}
+\begin{graybox}{Void percolation effect}
 \normalsize
 If $\rho_0$ is \emph{too large}, vacancies \textbf{percolate} and cut the
 lattice, so domains stop at finite size. The Moore lower bound is
 $\rho_0\simeq0.407$; since voids move, $0.45<\hat\rho_0<0.5$. Below it,
 $L(t)\sim t^{1/2}$ (Fig.\,4); above, the length saturates to a value depending on $\rho_0$ but not $N$.
 \end{graybox}
-
+\end{minipage}\hfill
+\begin{minipage}[c]{0.50\textwidth}
 \begin{center}
-\includegraphics[width=0.345\textwidth]{./img/fig_percolation_arrest_2d.pdf}\\
+% Adjusted width to fill the minipage column rather than the absolute text width
+\includegraphics[width=\textwidth]{./img/fig_percolation_arrest_2d.pdf}\\
 {\normalsize\textbf{Fig.\,4.} $L(t)\propto1/n(t)$: $t^{1/2}$ growth (dashed)
 below percolation; arrest at large $\rho_0$.}
 \end{center}
+\end{minipage}
+
 \end{redbox}
 \end{textblock}
 

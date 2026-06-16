@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2026.1.11)  15 JUN 2026 13:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2026.1.11)  15 JUN 2026 23:53
 entering extended mode
  \write18 enabled.
  %&-line parsing enabled.
@@ -702,18 +702,18 @@ Package pdftex.def Info: ./img/Picture8.pdf  used on input line 254.
 File: ./img/fig_scaling_1d.pdf Graphic file (type pdf)
 <use ./img/fig_scaling_1d.pdf>
 Package pdftex.def Info: ./img/fig_scaling_1d.pdf  used on input line 277.
-(pdftex.def)             Requested size: 990.72237pt x 381.5023pt.
+(pdftex.def)             Requested size: 950.68486pt x 366.08485pt.
 <./img/fig_snapshots_2d.pdf, id=14, 1033.72466pt x 246.22389pt>
 File: ./img/fig_snapshots_2d.pdf Graphic file (type pdf)
 <use ./img/fig_snapshots_2d.pdf>
-Package pdftex.def Info: ./img/fig_snapshots_2d.pdf  used on input line 294.
+Package pdftex.def Info: ./img/fig_snapshots_2d.pdf  used on input line 295.
 (pdftex.def)             Requested size: 740.54134pt x 176.3944pt.
 <./img/fig_percolation_arrest_2d.pdf, id=15, 517.73424pt x 400.11871pt>
 File: ./img/fig_percolation_arrest_2d.pdf Graphic file (type pdf)
 <use ./img/fig_percolation_arrest_2d.pdf>
 Package pdftex.def Info: ./img/fig_percolation_arrest_2d.pdf  used on input lin
-e 308.
-(pdftex.def)             Requested size: 345.25104pt x 266.82043pt.
+e 313.
+(pdftex.def)             Requested size: 500.36206pt x 386.69824pt.
 [1{C:/Users/gerar/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/ge
 rar/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/base/8r.enc}
 
@@ -763,13 +763,13 @@ LaTeX Font Warning: Size substitutions with differences
 
  ) 
 Here is how much of TeX's memory you used:
- 16355 strings out of 474485
- 331851 string characters out of 5743734
+ 16357 strings out of 474485
+ 331911 string characters out of 5743734
  1971542 words of memory out of 5000000
- 38368 multiletter control sequences out of 15000+600000
+ 38370 multiletter control sequences out of 15000+600000
  595684 words of font info for 112 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 83i,11n,87p,480b,914s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 83i,11n,87p,480b,959s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/gerar/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
 cmex10.pfb><C:/Users/gerar/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
 fonts/cm/cmmi12.pfb><C:/Users/gerar/AppData/Local/Programs/MiKTeX/fonts/type1/p
@@ -780,7 +780,7 @@ rams/MiKTeX/fonts/type1/urw/courier/ucrr8a.pfb><C:/Users/gerar/AppData/Local/Pr
 ograms/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/gerar/AppData/Local/Pr
 ograms/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/gerar/AppData/Local/Pr
 ograms/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on poster.pdf (1 page, 251938 bytes).
+Output written on poster.pdf (1 page, 252037 bytes).
 PDF statistics:
  299 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
